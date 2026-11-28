@@ -1,0 +1,9 @@
+"design","variable","prior_mean_difference","matched_mean_difference","prior_standardized_difference","matched_standardized_difference"
+"pre_window","year",-8.24137931034488,1.28571428571422,-0.565276030667462,0.0881871153641357
+"pre_window","log_ratio_tminus11",-1.03584383033539,-0.642128369549735,-0.763126458196417,-0.473068559189338
+"pre_window","prior_at_tminus11",-0.053639846743295,0,-0.12205488559347,0
+"pre_window","client_state_years10",-0.147509578544062,-0.285714285714286,-0.172790774553573,-0.334681945517495
+"full_state_history","year",-8.6957671957673,0.833333333333485,-0.578116308295431,0.0554020800465748
+"full_state_history","log_ratio_tminus11",-0.825539305742762,-0.633276224894948,-0.588201664999439,-0.451213076465964
+"full_state_history","prior_at_tminus11",-0.082010582010582,0,-0.18482914430429,0
+"full_state_history","client_state_years10",0,0,,

@@ -1,0 +1,5 @@
+"model","outcome","n","events","estimate","lo","hi","p","term"
+"reference","y1_conditions",93,31,9.55322935534845,3.05464506280349,33.6371373807419,7.23726523641706e-05,"trigger10"
+"earlier_shared_opponent","y1_conditions",93,31,11.7011225784917,3.47150326051103,46.5689830380815,3.91875853721064e-05,"trigger10"
+"earlier_shared_opponent","y1_conditions",93,31,1.06959620019149,0.270961854187212,4.01596319727235,0.920939043238221,"history_statusshared_opponent"
+"earlier_shared_opponent","y1_conditions",93,31,0.167263050817272,0.0290057673846263,0.734474645445626,0.0164241444610543,"history_statusno_match_incomplete_history"

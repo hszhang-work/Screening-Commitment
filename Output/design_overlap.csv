@@ -1,0 +1,10 @@
+"post1945","patron_group","ratio_band","exposed","unexposed","both"
+0,"other","10_or_more",0,5,FALSE
+1,"other","10_or_more",1,10,TRUE
+0,"Russia_USSR","10_or_more",0,4,FALSE
+1,"Russia_USSR","10_or_more",0,5,FALSE
+0,"US","10_or_more",0,1,FALSE
+1,"US","10_or_more",0,6,FALSE
+0,"other","below_10",0,6,FALSE
+1,"other","below_10",2,20,TRUE
+0,"Russia_USSR","below_10",0,3,FALSE
